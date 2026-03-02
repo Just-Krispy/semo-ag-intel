@@ -1,0 +1,25 @@
+🌾 **SEMO Ag Intelligence - Daily Brief**
+*Monday, March 02, 2026*
+
+**📊 COMMODITY WATCH**
+
+📈 **Cotton:** $64.96/lb (+2.2% 7d) — Strong demand
+📈 **Soybeans:** $1161.5/bu (+2.4% 7d) — Export strength
+📈 **Corn:** $444.0/bu (+3.86% 7d) — Ethanol demand up
+
+**☀️ WEATHER INTEL**
+
+• **Today:** Cloudy then Slight Chance Drizzle, 48°F
+• **Outlook:** 12 periods with rain expected
+• **Planting Window:** Favorable
+• **Soil Moisture:** Dry
+
+**🎯 BOTTOM LINE**
+
+• ✅ **Cotton strength:** Up 2.2% — positive for Scott County growers
+• ✅ **Soybean rally:** Up 2.4% — export demand strong
+• 🌱 **Planting window open:** Favorable conditions for field work
+• ☀️ **Dry conditions:** Irrigation planning may be needed
+
+---
+*Dashboard: https://just-krispy.github.io/semo-ag-intel*

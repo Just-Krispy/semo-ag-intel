@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-03-02T17:01:22.381115",
+  "location": "Cape Girardeau, MO (SEMO Region)",
+  "weather": {
+    "today": "Cloudy then Slight Chance Drizzle, 48\u00b0F",
+    "week_outlook": "12 periods with rain expected",
+    "rain_days": [
+      "Tonight",
+      "Tuesday",
+      "Tuesday Night"
+    ],
+    "soil_moisture": "Dry",
+    "planting_window": "Favorable",
+    "frost_risk": "High (last frost ~Apr 5)",
+    "heat_stress": "None",
+    "detailed_forecast": "A slight chance of drizzle between 3pm and 4pm. Cloudy, with a high near 48. Northeast wind around 7 mph."
+  }
+}

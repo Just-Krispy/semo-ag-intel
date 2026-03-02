@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-03-02T17:01:16.759789",
+  "commodities": {
+    "cotton": {
+      "price": 64.96,
+      "change_7d": 2.2,
+      "trend": "up",
+      "outlook": "Strong demand"
+    },
+    "soybeans": {
+      "price": 1161.5,
+      "change_7d": 2.4,
+      "trend": "up",
+      "outlook": "Export strength"
+    },
+    "corn": {
+      "price": 444.0,
+      "change_7d": 3.86,
+      "trend": "up",
+      "outlook": "Ethanol demand up"
+    }
+  }
+}
